@@ -1,0 +1,3 @@
+/* Lightweight reveal and hover motion. Reduced-motion preferences are respected in style.css. */
+@keyframes softRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero-inner{animation:softRise .9s ease both}.hero-actions{animation:softRise 1.15s ease both}
